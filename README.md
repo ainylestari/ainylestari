@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Ainy Lestari 👋
 
 Informatics student at **UPN "Veteran" Yogyakarta**, focused on building complete, working software for web and mobile.
@@ -27,4 +26,4 @@ Informatics student at **UPN "Veteran" Yogyakarta**, focused on building complet
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ainilestari)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ainilestari206@gmail.com)
-```
+
