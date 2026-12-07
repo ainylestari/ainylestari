@@ -1,29 +1,30 @@
-# Hi, I'm Ainy👋
-  <!-- passionate about building cool tech 💻, creating aesthetic interfaces 🎨, and exploring ideas 🚀.
+```markdown
+# Hi, I'm Ainy Lestari 👋
 
-<!--
-**ainylestari/ainylestari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics student at **UPN "Veteran" Yogyakarta**, focused on building complete, working software for web and mobile.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNm80MnV5ZmR2MGVwamYwemM5OXQ5MG11YXBwbnNsa2FmcHVud3BpaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LHZyixOnHwDDy/giphy.gif" width="400" height="300" />
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-<a align="center" href="https://github.com/ainylestari/convoychat">
-  <img height=200 align="center" background-color="black" src="https://github-readme-stats.vercel.app/api/top-langs?username=ainylestari&layout=compact&langs_count=10&card_width=420&bg_color=000000&text_color=ffffff" />
+## 🔭 Focus Areas
+
+- Web and mobile application development
+- Expert systems and decision-support applications
+- Software testing (White Box, Black Box, Stress Testing)
+
+## 📊 GitHub Stats
+
+<a href="https://github.com/ainylestari">
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=ainylestari&layout=compact&langs_count=8&card_width=420&hide_border=true&theme=transparent" />
 </a>
 
 ## 📬 Connect with me
-[![Instagram](https://img.shields.io/badge/-@ainylest_ryz-blue?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ainylest_ryz)
-[![LinkedIn](https://img.shields.io/badge/-Ainy%20Lestari-pink?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/ainilestari)](https://linkedin.com/in/ainilestari)
-[![Email](https://img.shields.io/badge/-ainilestari206@gmail.com-%23333?style=flat-square&logo=gmail&logoColor=white)](mailto:ainilestari206@gmail.com)
-[![Discord](https://img.shields.io/badge/-ainyvzzn-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/ainyvzzn)
 
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ainilestari)
+[![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ainilestari206@gmail.com)
+```
