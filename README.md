@@ -29,11 +29,13 @@ Probably listening to music while wondering why the code worked five minutes ago
 - 🐛 Finding bugs that I probably created myself
 - ☕ Debugging code and questioning my life choices
   
+<!-- 
 ## 🧰 Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,dart,react,js,php,python,java,cpp,supabase,mysql,git&perline=11" alt="skills" />
-</p>
+</p> 
+-->
 
 ## 💌 Let's connect
 
