@@ -12,13 +12,11 @@
 
 ## ✨ About
 
-Just an Informatics student trying to make computers understand what I want. 
+Just a girl navigating the world of Informatics, one bug at a time.
 
-Sometimes I code, sometimes I debug, sometimes I stare at the screen waiting for the code to fix itself. 
+A little introverted, a little curious, and somehow always ending up with too many ideas and unfinished projects.
 
-Currently learning frontend development, exploring UI/UX, and collecting unfinished ideas like Pokémon. 💙
-
-Probably listening to music while wondering why the code worked five minutes ago.
+Usually found listening to music, overthinking simple things, or wondering why my code suddenly stopped working. 💙
 
 ## 🌸 What I do
 
@@ -29,13 +27,12 @@ Probably listening to music while wondering why the code worked five minutes ago
 - 🐛 Finding bugs that I probably created myself
 - ☕ Debugging code and questioning my life choices
   
-<!-- 
 ## 🧰 Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,js,php,python,java,cpp,supabase,mysql,git&perline=11" alt="skills" />
-</p> 
--->
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,flutter,dart,php,supabase,mysql,sqlite,figma,git,github,vscode&perline=9" alt="skills" />
+</p>
+
 
 ## 💌 Let's connect
 
