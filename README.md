@@ -10,15 +10,15 @@
 
 <br>
 
-## ✨ About
+## 🪼 About
 
 Just a girl navigating the world of Informatics, one bug at a time.
 
 A little introverted, a little curious, and somehow always ending up with too many ideas and unfinished projects.
 
-Usually found listening to music, overthinking simple things, or wondering why my code suddenly stopped working. 💙
+Usually found listening to music, overthinking simple things, or wondering why my code suddenly stopped working.
 
-## 🌸 What I do
+## 🐳 What I do
 
 - 📱 Making mobile apps and hoping they don't crash (Flutter)
 - 🌐 Turning random ideas into websites (React, PHP)
@@ -27,14 +27,14 @@ Usually found listening to music, overthinking simple things, or wondering why m
 - 🐛 Finding bugs that I probably created myself
 - ☕ Debugging code and questioning my life choices
   
-## 🧰 Toolbox
+## ⚓ Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,flutter,dart,php,supabase,mysql,sqlite,figma,git,github,vscode&perline=9" alt="skills" />
 </p>
 
 
-## 💌 Let's connect
+## ♾️ Let's connect
 
 <p>
   <a href="https://linkedin.com/in/ainilestari"><img src="https://img.shields.io/badge/LinkedIn-F472B6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
